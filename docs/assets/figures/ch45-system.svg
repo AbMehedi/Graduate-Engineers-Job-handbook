@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 344" width="720" height="344" role="img"><title>The AI image service: the request path on top, the worker path below</title><style>
+svg{color-scheme:light dark}
+.bg{fill:#fff}.t{fill:#191919}.m{fill:#666}.g{stroke:#e7e7e7}.ax{stroke:#c2c2c2}
+.ref{stroke:#666;stroke-width:1.5;stroke-dasharray:6 4;fill:none}
+.s1{stroke:#257de0}.s2{stroke:#f47230}.s3{stroke:#00b894}.s0{stroke:#c2c2c2}
+.f1{fill:#257de0}.f2{fill:#f47230}.f3{fill:#00b894}.f0{fill:#e7e7e7}.f9{fill:#b4b4b4}
+.ring{stroke:#fff;stroke-width:2}.card{fill:#fff;stroke:#c2c2c2}
+@media (prefers-color-scheme:dark){
+.bg{fill:#191919}.t{fill:#efefef}.m{fill:#9c9c9c}.g{stroke:#303030}.ax{stroke:#474747}
+.ref{stroke:#9c9c9c}
+.s1{stroke:#338ced}.s2{stroke:#e76624}.s3{stroke:#00a888}.s0{stroke:#474747}
+.f1{fill:#338ced}.f2{fill:#e76624}.f3{fill:#00a888}.f0{fill:#383838}.f9{fill:#5c5c5c}
+.ring{stroke:#191919}.card{fill:#191919;stroke:#474747}}
+text{font:13px system-ui,-apple-system,"Segoe UI",sans-serif}
+.b{font-weight:600}.sm{font-size:12px}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+.l{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+</style><rect width="100%" height="100%" class="bg"/>
+<text x="12.0" y="20.0" class="t b" text-anchor="start">Answers in milliseconds</text>
+<text x="12.0" y="180.0" class="t b" text-anchor="start">Works in seconds</text>
+<rect x="12.0" y="32.0" width="150.0" height="50.0" rx="6" class="card" />
+<text x="87.0" y="53.0" class="t b" text-anchor="middle">Browser</text>
+<text x="87.0" y="70.0" class="m sm" text-anchor="middle">DNS, TCP, TLS</text>
+<rect x="194.0" y="32.0" width="150.0" height="50.0" rx="6" class="card" />
+<text x="269.0" y="53.0" class="t b" text-anchor="middle">CDN and WAF</text>
+<text x="269.0" y="70.0" class="m sm" text-anchor="middle">cache, filter</text>
+<rect x="376.0" y="32.0" width="150.0" height="50.0" rx="6" class="card" />
+<text x="451.0" y="53.0" class="t b" text-anchor="middle">Load balancer</text>
+<text x="451.0" y="70.0" class="m sm" text-anchor="middle">a healthy copy</text>
+<rect x="558.0" y="32.0" width="150.0" height="50.0" rx="6" class="card" />
+<text x="633.0" y="53.0" class="t b" text-anchor="middle">Images API</text>
+<text x="633.0" y="70.0" class="m sm" text-anchor="middle">login, checks, 202</text>
+<rect x="12.0" y="192.0" width="150.0" height="50.0" rx="6" class="card" />
+<text x="87.0" y="213.0" class="t b" text-anchor="middle">GPU worker</text>
+<text x="87.0" y="230.0" class="m sm" text-anchor="middle">runs the model</text>
+<rect x="194.0" y="192.0" width="150.0" height="50.0" rx="6" class="card" />
+<text x="269.0" y="213.0" class="t b" text-anchor="middle">Queue</text>
+<text x="269.0" y="230.0" class="m sm" text-anchor="middle">at least once</text>
+<rect x="376.0" y="192.0" width="150.0" height="50.0" rx="6" class="card" />
+<text x="451.0" y="213.0" class="t b" text-anchor="middle">PostgreSQL</text>
+<text x="451.0" y="230.0" class="m sm" text-anchor="middle">jobs and outbox</text>
+<rect x="558.0" y="192.0" width="150.0" height="50.0" rx="6" class="card" />
+<text x="633.0" y="213.0" class="t b" text-anchor="middle">Object storage</text>
+<text x="633.0" y="230.0" class="m sm" text-anchor="middle">private images</text>
+<line x1="164.0" y1="57.0" x2="183.0" y2="57.0" class="l s1" />
+<path d="M192.0 57.0L182.0 52.5L182.0 61.5Z" class="f1" />
+<line x1="346.0" y1="57.0" x2="365.0" y2="57.0" class="l s1" />
+<path d="M374.0 57.0L364.0 52.5L364.0 61.5Z" class="f1" />
+<line x1="528.0" y1="57.0" x2="547.0" y2="57.0" class="l s1" />
+<path d="M556.0 57.0L546.0 52.5L546.0 61.5Z" class="f1" />
+<path d="M590.0 82.0L590.0 132.0L451.0 132.0L451.0 180.0" class="l s1" />
+<line x1="451.0" y1="170.0" x2="451.0" y2="181.0" class="l s1" />
+<path d="M451.0 190.0L455.5 180.0L446.5 180.0Z" class="f1" />
+<text x="520.0" y="124.0" class="m sm" text-anchor="middle">job and event</text>
+<text x="520.0" y="148.0" class="m sm" text-anchor="middle">in one transaction</text>
+<line x1="660.0" y1="82.0" x2="660.0" y2="181.0" class="l s1" />
+<path d="M660.0 190.0L664.5 180.0L655.5 180.0Z" class="f1" />
+<text x="668.0" y="140.0" class="m sm" text-anchor="start">image</text>
+<line x1="374.0" y1="217.0" x2="355.0" y2="217.0" class="l s2" />
+<path d="M346.0 217.0L356.0 221.5L356.0 212.5Z" class="f2" />
+<line x1="192.0" y1="217.0" x2="173.0" y2="217.0" class="l s2" />
+<path d="M164.0 217.0L174.0 221.5L174.0 212.5Z" class="f2" />
+<path d="M110.0 242.0L110.0 274.0L451.0 274.0L451.0 254.0" class="l s2" />
+<line x1="451.0" y1="264.0" x2="451.0" y2="253.0" class="l s2" />
+<path d="M451.0 244.0L446.5 254.0L455.5 254.0Z" class="f2" />
+<text x="280.0" y="268.0" class="m sm" text-anchor="middle">result</text>
+<path d="M633.0 242.0L633.0 304.0L60.0 304.0L60.0 254.0" class="l s2" />
+<line x1="60.0" y1="264.0" x2="60.0" y2="253.0" class="l s2" />
+<path d="M60.0 244.0L55.5 254.0L64.5 254.0Z" class="f2" />
+<text x="346.0" y="298.0" class="m sm" text-anchor="middle">fetches the image</text>
+<line x1="12.0" y1="330.0" x2="30.0" y2="330.0" class="l s1" />
+<text x="37.0" y="334.0" class="m" text-anchor="start">While the user waits</text>
+<line x1="201.0" y1="330.0" x2="219.0" y2="330.0" class="l s2" />
+<text x="226.0" y="334.0" class="m" text-anchor="start">Afterwards</text>
+</svg>

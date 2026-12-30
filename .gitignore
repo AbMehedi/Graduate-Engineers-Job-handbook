@@ -1,0 +1,7 @@
+site/
+.cache/
+.venv/
+__pycache__/
+.hypothesis/
+# Original book, not published
+full-book.pdf

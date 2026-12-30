@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 140" width="720" height="140" role="img"><title>The stages of a compiler</title><style>
+svg{color-scheme:light dark}
+.bg{fill:#fff}.t{fill:#191919}.m{fill:#666}.g{stroke:#e7e7e7}.ax{stroke:#c2c2c2}
+.ref{stroke:#666;stroke-width:1.5;stroke-dasharray:6 4;fill:none}
+.s1{stroke:#257de0}.s2{stroke:#f47230}.s3{stroke:#00b894}.s0{stroke:#c2c2c2}
+.f1{fill:#257de0}.f2{fill:#f47230}.f3{fill:#00b894}.f0{fill:#e7e7e7}.f9{fill:#b4b4b4}
+.ring{stroke:#fff;stroke-width:2}.card{fill:#fff;stroke:#c2c2c2}
+@media (prefers-color-scheme:dark){
+.bg{fill:#191919}.t{fill:#efefef}.m{fill:#9c9c9c}.g{stroke:#303030}.ax{stroke:#474747}
+.ref{stroke:#9c9c9c}
+.s1{stroke:#338ced}.s2{stroke:#e76624}.s3{stroke:#00a888}.s0{stroke:#474747}
+.f1{fill:#338ced}.f2{fill:#e76624}.f3{fill:#00a888}.f0{fill:#383838}.f9{fill:#5c5c5c}
+.ring{stroke:#191919}.card{fill:#191919;stroke:#474747}}
+text{font:13px system-ui,-apple-system,"Segoe UI",sans-serif}
+.b{font-weight:600}.sm{font-size:12px}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+.l{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+</style><rect width="100%" height="100%" class="bg"/>
+<rect x="2.0" y="2.0" width="224.0" height="50.0" rx="6" class="card" />
+<text x="114.0" y="23.0" class="t b" text-anchor="middle">source text</text>
+<text x="114.0" y="40.0" class="m sm" text-anchor="middle">what you wrote</text>
+<rect x="248.0" y="2.0" width="224.0" height="50.0" rx="6" class="card" />
+<text x="360.0" y="23.0" class="t b" text-anchor="middle">tokens</text>
+<text x="360.0" y="40.0" class="m sm" text-anchor="middle">made by the lexer</text>
+<line x1="227.0" y1="27.0" x2="237.0" y2="27.0" class="l s1" />
+<path d="M246.0 27.0L236.0 22.5L236.0 31.5Z" class="f1" />
+<rect x="494.0" y="2.0" width="224.0" height="50.0" rx="6" class="card" />
+<text x="606.0" y="23.0" class="t b" text-anchor="middle">syntax tree</text>
+<text x="606.0" y="40.0" class="m sm" text-anchor="middle">made by the parser</text>
+<line x1="473.0" y1="27.0" x2="483.0" y2="27.0" class="l s1" />
+<path d="M492.0 27.0L482.0 22.5L482.0 31.5Z" class="f1" />
+<rect x="2.0" y="88.0" width="224.0" height="50.0" rx="6" class="card" />
+<text x="114.0" y="109.0" class="t b" text-anchor="middle">intermediate code</text>
+<text x="114.0" y="126.0" class="m sm" text-anchor="middle">names, types checked</text>
+<rect x="248.0" y="88.0" width="224.0" height="50.0" rx="6" class="card" />
+<text x="360.0" y="109.0" class="t b" text-anchor="middle">better code</text>
+<text x="360.0" y="126.0" class="m sm" text-anchor="middle">made by the optimiser</text>
+<line x1="227.0" y1="113.0" x2="237.0" y2="113.0" class="l s1" />
+<path d="M246.0 113.0L236.0 108.5L236.0 117.5Z" class="f1" />
+<rect x="494.0" y="88.0" width="224.0" height="50.0" rx="6" class="card" />
+<text x="606.0" y="109.0" class="t b" text-anchor="middle">machine code</text>
+<text x="606.0" y="126.0" class="m sm" text-anchor="middle">or bytecode</text>
+<line x1="473.0" y1="113.0" x2="483.0" y2="113.0" class="l s1" />
+<path d="M492.0 113.0L482.0 108.5L482.0 117.5Z" class="f1" />
+<path d="M606.0 52.0L606.0 68.0L114.0 68.0L114.0 76.0" class="l s1" />
+<line x1="114.0" y1="74.0" x2="114.0" y2="77.0" class="l s1" />
+<path d="M114.0 86.0L118.5 76.0L109.5 76.0Z" class="f1" />
+</svg>

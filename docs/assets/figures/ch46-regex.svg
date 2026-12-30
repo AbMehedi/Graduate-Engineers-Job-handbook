@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img"><title>Steps to match against text length</title><style>
+svg{color-scheme:light dark}
+.bg{fill:#fff}.t{fill:#191919}.m{fill:#666}.g{stroke:#e7e7e7}.ax{stroke:#c2c2c2}
+.ref{stroke:#666;stroke-width:1.5;stroke-dasharray:6 4;fill:none}
+.s1{stroke:#257de0}.s2{stroke:#f47230}.s3{stroke:#00b894}.s0{stroke:#c2c2c2}
+.f1{fill:#257de0}.f2{fill:#f47230}.f3{fill:#00b894}.f0{fill:#e7e7e7}.f9{fill:#b4b4b4}
+.ring{stroke:#fff;stroke-width:2}.card{fill:#fff;stroke:#c2c2c2}
+@media (prefers-color-scheme:dark){
+.bg{fill:#191919}.t{fill:#efefef}.m{fill:#9c9c9c}.g{stroke:#303030}.ax{stroke:#474747}
+.ref{stroke:#9c9c9c}
+.s1{stroke:#338ced}.s2{stroke:#e76624}.s3{stroke:#00a888}.s0{stroke:#474747}
+.f1{fill:#338ced}.f2{fill:#e76624}.f3{fill:#00a888}.f0{fill:#383838}.f9{fill:#5c5c5c}
+.ring{stroke:#191919}.card{fill:#191919;stroke:#474747}}
+text{font:13px system-ui,-apple-system,"Segoe UI",sans-serif}
+.b{font-weight:600}.sm{font-size:12px}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+.l{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+</style><rect width="100%" height="100%" class="bg"/>
+<line x1="64.0" y1="308.0" x2="590.0" y2="308.0" class="g" />
+<text x="56.0" y="312.0" class="m sm" text-anchor="end">1</text>
+<line x1="64.0" y1="244.0" x2="590.0" y2="244.0" class="g" />
+<text x="56.0" y="248.0" class="m sm" text-anchor="end">1,000</text>
+<line x1="64.0" y1="180.0" x2="590.0" y2="180.0" class="g" />
+<text x="56.0" y="184.0" class="m sm" text-anchor="end">1 million</text>
+<line x1="64.0" y1="116.0" x2="590.0" y2="116.0" class="g" />
+<text x="56.0" y="120.0" class="m sm" text-anchor="end">1 billion</text>
+<line x1="64.0" y1="52.0" x2="590.0" y2="52.0" class="g" />
+<text x="56.0" y="56.0" class="m sm" text-anchor="end">1 trillion</text>
+<text x="64.0" y="328.0" class="m sm" text-anchor="middle">1</text>
+<text x="185.4" y="328.0" class="m sm" text-anchor="middle">10</text>
+<text x="320.3" y="328.0" class="m sm" text-anchor="middle">20</text>
+<text x="455.1" y="328.0" class="m sm" text-anchor="middle">30</text>
+<text x="590.0" y="328.0" class="m sm" text-anchor="middle">40</text>
+<line x1="64.0" y1="308.0" x2="590.0" y2="308.0" class="ax" />
+<text x="327.0" y="350.0" class="m" text-anchor="middle">Characters</text>
+<text x="8.0" y="20.0" class="m" text-anchor="start">Steps</text>
+<path d="M64.0 308.0L77.5 301.6L91.0 295.2L104.5 288.7L117.9 282.3L131.4 275.9L144.9 269.5L158.4 263.0L171.9 256.6L185.4 250.2L198.9 243.8L212.4 237.4L225.8 230.9L239.3 224.5L252.8 218.1L266.3 211.7L279.8 205.2L293.3 198.8L306.8 192.4L320.3 186.0L333.7 179.6L347.2 173.1L360.7 166.7L374.2 160.3L387.7 153.9L401.2 147.5L414.7 141.0L428.2 134.6L441.6 128.2L455.1 121.8L468.6 115.3L482.1 108.9L495.6 102.5L509.1 96.1L522.6 89.7L536.1 83.2L549.5 76.8L563.0 70.4L576.5 64.0L590.0 57.5" class="l s2" />
+<text x="598.0" y="61.5" class="t b" text-anchor="start">Exponential</text>
+<path d="M64.0 278.9L77.5 275.6L91.0 272.7L104.5 270.2L117.9 268.0L131.4 266.0L144.9 264.2L158.4 262.6L171.9 261.0L185.4 259.6L198.9 258.3L212.4 257.1L225.8 256.0L239.3 254.9L252.8 253.9L266.3 252.9L279.8 252.0L293.3 251.1L306.8 250.3L320.3 249.5L333.7 248.7L347.2 247.9L360.7 247.2L374.2 246.6L387.7 245.9L401.2 245.3L414.7 244.6L428.2 244.0L441.6 243.5L455.1 242.9L468.6 242.4L482.1 241.8L495.6 241.3L509.1 240.8L522.6 240.3L536.1 239.9L549.5 239.4L563.0 238.9L576.5 238.5L590.0 238.1" class="l s1" />
+<text x="598.0" y="242.1" class="t b" text-anchor="start">Cloudflare, n²</text>
+<path d="M64.0 308.0L77.5 301.6L91.0 297.8L104.5 295.2L117.9 293.1L131.4 291.4L144.9 290.0L158.4 288.7L171.9 287.6L185.4 286.7L198.9 285.8L212.4 285.0L225.8 284.2L239.3 283.5L252.8 282.9L266.3 282.3L279.8 281.8L293.3 281.2L306.8 280.7L320.3 280.2L333.7 279.8L347.2 279.4L360.7 278.9L374.2 278.6L387.7 278.2L401.2 277.8L414.7 277.5L428.2 277.1L441.6 276.8L455.1 276.5L468.6 276.2L482.1 275.9L495.6 275.6L509.1 275.3L522.6 275.1L536.1 274.8L549.5 274.5L563.0 274.3L576.5 274.1L590.0 273.8" class="l s3" />
+<text x="598.0" y="277.8" class="t b" text-anchor="start">Linear</text>
+</svg>

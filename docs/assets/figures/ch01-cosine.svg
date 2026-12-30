@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 184" width="720" height="184" role="img"><title>Cosine similarity at three angles</title><style>
+svg{color-scheme:light dark}
+.bg{fill:#fff}.t{fill:#191919}.m{fill:#666}.g{stroke:#e7e7e7}.ax{stroke:#c2c2c2}
+.ref{stroke:#666;stroke-width:1.5;stroke-dasharray:6 4;fill:none}
+.s1{stroke:#257de0}.s2{stroke:#f47230}.s3{stroke:#00b894}.s0{stroke:#c2c2c2}
+.f1{fill:#257de0}.f2{fill:#f47230}.f3{fill:#00b894}.f0{fill:#e7e7e7}.f9{fill:#b4b4b4}
+.ring{stroke:#fff;stroke-width:2}.card{fill:#fff;stroke:#c2c2c2}
+@media (prefers-color-scheme:dark){
+.bg{fill:#191919}.t{fill:#efefef}.m{fill:#9c9c9c}.g{stroke:#303030}.ax{stroke:#474747}
+.ref{stroke:#9c9c9c}
+.s1{stroke:#338ced}.s2{stroke:#e76624}.s3{stroke:#00a888}.s0{stroke:#474747}
+.f1{fill:#338ced}.f2{fill:#e76624}.f3{fill:#00a888}.f0{fill:#383838}.f9{fill:#5c5c5c}
+.ring{stroke:#191919}.card{fill:#191919;stroke:#474747}}
+text{font:13px system-ui,-apple-system,"Segoe UI",sans-serif}
+.b{font-weight:600}.sm{font-size:12px}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+.l{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+</style><rect width="100%" height="100%" class="bg"/>
+<line x1="120.0" y1="110.0" x2="203.0" y2="110.0" class="l s1" />
+<path d="M212.0 110.0L202.0 105.5L202.0 114.5Z" class="f1" />
+<line x1="120.0" y1="110.0" x2="191.9" y2="68.5" class="l s2" />
+<path d="M199.7 64.0L188.7 65.1L193.2 72.9Z" class="f2" />
+<path d="M146.0 110.0L146.0 109.5L146.0 109.1L146.0 108.6L145.9 108.1L145.9 107.7L145.8 107.2L145.8 106.7L145.7 106.3L145.7 105.8L145.6 105.3L145.5 104.9L145.4 104.4L145.3 104.0L145.2 103.5L145.1 103.0L144.9 102.6L144.8 102.1L144.6 101.7L144.5 101.3L144.3 100.8L144.2 100.4L144.0 99.9L143.8 99.5L143.6 99.1L143.4 98.7L143.2 98.2L143.0 97.8L142.7 97.4L142.5 97.0" class="l s0" />
+<text x="152.8" y="103.2" class="m sm" text-anchor="start">30°</text>
+<text x="120.0" y="144.0" class="t b" text-anchor="middle">cos θ = 0.87</text>
+<text x="120.0" y="164.0" class="m sm" text-anchor="middle">mostly the same direction</text>
+<line x1="360.0" y1="110.0" x2="443.0" y2="110.0" class="l s1" />
+<path d="M452.0 110.0L442.0 105.5L442.0 114.5Z" class="f1" />
+<line x1="360.0" y1="110.0" x2="360.0" y2="27.0" class="l s2" />
+<path d="M360.0 18.0L355.5 28.0L364.5 28.0Z" class="f2" />
+<path d="M386.0 110.0L386.0 108.6L385.8 107.2L385.7 105.8L385.4 104.4L385.1 103.0L384.6 101.7L384.2 100.4L383.6 99.1L383.0 97.8L382.3 96.6L381.5 95.4L380.7 94.3L379.8 93.2L378.9 92.1L377.9 91.1L376.8 90.2L375.7 89.3L374.6 88.5L373.4 87.7L372.2 87.0L370.9 86.4L369.6 85.8L368.3 85.4L367.0 84.9L365.6 84.6L364.2 84.3L362.8 84.2L361.4 84.0L360.0 84.0" class="l s0" />
+<text x="384.0" y="88.0" class="m sm" text-anchor="start">90°</text>
+<text x="360.0" y="144.0" class="t b" text-anchor="middle">cos θ = 0.00</text>
+<text x="360.0" y="164.0" class="m sm" text-anchor="middle">unrelated (orthogonal)</text>
+<line x1="600.0" y1="110.0" x2="683.0" y2="110.0" class="l s1" />
+<path d="M692.0 110.0L682.0 105.5L682.0 114.5Z" class="f1" />
+<line x1="600.0" y1="110.0" x2="528.1" y2="68.5" class="l s2" />
+<path d="M520.3 64.0L526.8 72.9L531.3 65.1Z" class="f2" />
+<path d="M626.0 110.0L625.9 107.7L625.6 105.3L625.1 103.0L624.3 100.8L623.4 98.7L622.3 96.6L621.0 94.6L619.5 92.8L617.9 91.1L616.1 89.6L614.2 88.2L612.2 87.0L610.1 86.0L607.9 85.2L605.6 84.6L603.3 84.2L600.9 84.0L598.6 84.0L596.3 84.3L594.0 84.7L591.7 85.4L589.5 86.2L587.4 87.3L585.4 88.5L583.5 89.9L581.8 91.5L580.2 93.2L578.7 95.0L577.5 97.0" class="l s0" />
+<text x="608.8" y="79.2" class="m sm" text-anchor="start">150°</text>
+<text x="600.0" y="144.0" class="t b" text-anchor="middle">cos θ = −0.87</text>
+<text x="600.0" y="164.0" class="m sm" text-anchor="middle">mostly opposite</text>
+</svg>

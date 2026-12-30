@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img"><title>Cache hit rate against cache size</title><style>
+svg{color-scheme:light dark}
+.bg{fill:#fff}.t{fill:#191919}.m{fill:#666}.g{stroke:#e7e7e7}.ax{stroke:#c2c2c2}
+.ref{stroke:#666;stroke-width:1.5;stroke-dasharray:6 4;fill:none}
+.s1{stroke:#257de0}.s2{stroke:#f47230}.s3{stroke:#00b894}.s0{stroke:#c2c2c2}
+.f1{fill:#257de0}.f2{fill:#f47230}.f3{fill:#00b894}.f0{fill:#e7e7e7}.f9{fill:#b4b4b4}
+.ring{stroke:#fff;stroke-width:2}.card{fill:#fff;stroke:#c2c2c2}
+@media (prefers-color-scheme:dark){
+.bg{fill:#191919}.t{fill:#efefef}.m{fill:#9c9c9c}.g{stroke:#303030}.ax{stroke:#474747}
+.ref{stroke:#9c9c9c}
+.s1{stroke:#338ced}.s2{stroke:#e76624}.s3{stroke:#00a888}.s0{stroke:#474747}
+.f1{fill:#338ced}.f2{fill:#e76624}.f3{fill:#00a888}.f0{fill:#383838}.f9{fill:#5c5c5c}
+.ring{stroke:#191919}.card{fill:#191919;stroke:#474747}}
+text{font:13px system-ui,-apple-system,"Segoe UI",sans-serif}
+.b{font-weight:600}.sm{font-size:12px}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+.l{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+</style><rect width="100%" height="100%" class="bg"/>
+<line x1="64.0" y1="308.0" x2="620.0" y2="308.0" class="g" />
+<text x="56.0" y="312.0" class="m sm" text-anchor="end">0%</text>
+<line x1="64.0" y1="244.0" x2="620.0" y2="244.0" class="g" />
+<text x="56.0" y="248.0" class="m sm" text-anchor="end">25%</text>
+<line x1="64.0" y1="180.0" x2="620.0" y2="180.0" class="g" />
+<text x="56.0" y="184.0" class="m sm" text-anchor="end">50%</text>
+<line x1="64.0" y1="116.0" x2="620.0" y2="116.0" class="g" />
+<text x="56.0" y="120.0" class="m sm" text-anchor="end">75%</text>
+<line x1="64.0" y1="52.0" x2="620.0" y2="52.0" class="g" />
+<text x="56.0" y="56.0" class="m sm" text-anchor="end">100%</text>
+<text x="64.0" y="328.0" class="m sm" text-anchor="middle">1</text>
+<text x="222.9" y="328.0" class="m sm" text-anchor="middle">100</text>
+<text x="381.7" y="328.0" class="m sm" text-anchor="middle">10,000</text>
+<text x="540.6" y="328.0" class="m sm" text-anchor="middle">1 million</text>
+<line x1="64.0" y1="308.0" x2="620.0" y2="308.0" class="ax" />
+<text x="342.0" y="350.0" class="m" text-anchor="middle">Links kept in the cache</text>
+<text x="8.0" y="20.0" class="m" text-anchor="start">Requests answered by the cache</text>
+<path d="M64.0 292.7L87.9 285.0L101.9 279.9L111.8 276.1L119.5 273.0L125.8 270.4L131.1 268.2L139.8 264.6L146.7 261.7L155.0 258.1L161.7 255.3L169.0 252.1L176.4 248.9L183.6 245.8L190.4 242.8L197.5 239.6L204.7 236.5L211.5 233.5L218.4 230.4L225.8 227.1L232.7 224.1L239.9 220.9L246.9 217.8L253.9 214.7L261.0 211.6L268.1 208.4L275.1 205.3L282.2 202.2L289.2 199.0L296.2 195.9L303.3 192.8L310.3 189.7L317.4 186.5L324.4 183.4L331.4 180.3L338.5 177.1L345.5 174.0L352.6 170.9L359.6 167.8L366.6 164.6L373.7 161.5L380.7 158.4L387.7 155.2L394.8 152.1L401.8 149.0L408.9 145.9L415.9 142.7L422.9 139.6L430.0 136.5L437.0 133.3L444.1 130.2L451.1 127.1L458.1 124.0L465.2 120.8L472.2 117.7L479.2 114.6L486.3 111.4L493.3 108.3L500.4 105.2L507.4 102.1L514.4 98.9L521.5 95.8L528.5 92.7L535.5 89.5L542.6 86.4L549.6 83.3L556.7 80.2L563.7 77.0L570.7 73.9L577.8 70.8L584.8 67.6L591.8 64.5L598.9 61.4L605.9 58.3L613.0 55.1L620.0 52.0" class="l s1" />
+<circle cx="381.7" cy="157.9" r="5" class="f1 ring"/>
+<text x="391.7" y="175.9" class="t b" text-anchor="start">0.1% of links: 59%</text>
+<circle cx="540.6" cy="87.3" r="5" class="f1 ring"/>
+<text x="550.6" y="105.3" class="t b" text-anchor="start">10% of links: 86%</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 140" width="720" height="140" role="img"><title>What each stage of a CNN sees</title><style>
+svg{color-scheme:light dark}
+.bg{fill:#fff}.t{fill:#191919}.m{fill:#666}.g{stroke:#e7e7e7}.ax{stroke:#c2c2c2}
+.ref{stroke:#666;stroke-width:1.5;stroke-dasharray:6 4;fill:none}
+.s1{stroke:#257de0}.s2{stroke:#f47230}.s3{stroke:#00b894}.s0{stroke:#c2c2c2}
+.f1{fill:#257de0}.f2{fill:#f47230}.f3{fill:#00b894}.f0{fill:#e7e7e7}.f9{fill:#b4b4b4}
+.ring{stroke:#fff;stroke-width:2}.card{fill:#fff;stroke:#c2c2c2}
+@media (prefers-color-scheme:dark){
+.bg{fill:#191919}.t{fill:#efefef}.m{fill:#9c9c9c}.g{stroke:#303030}.ax{stroke:#474747}
+.ref{stroke:#9c9c9c}
+.s1{stroke:#338ced}.s2{stroke:#e76624}.s3{stroke:#00a888}.s0{stroke:#474747}
+.f1{fill:#338ced}.f2{fill:#e76624}.f3{fill:#00a888}.f0{fill:#383838}.f9{fill:#5c5c5c}
+.ring{stroke:#191919}.card{fill:#191919;stroke:#474747}}
+text{font:13px system-ui,-apple-system,"Segoe UI",sans-serif}
+.b{font-weight:600}.sm{font-size:12px}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+.l{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+</style><rect width="100%" height="100%" class="bg"/>
+<rect x="2.0" y="2.0" width="162.5" height="50.0" rx="6" class="card" />
+<text x="83.2" y="23.0" class="t b" text-anchor="middle">224×224×3</text>
+<text x="83.2" y="40.0" class="m sm" text-anchor="middle">pixels</text>
+<rect x="186.5" y="2.0" width="162.5" height="50.0" rx="6" class="card" />
+<text x="267.8" y="23.0" class="t b" text-anchor="middle">112×112×64</text>
+<text x="267.8" y="40.0" class="m sm" text-anchor="middle">edges, colours</text>
+<line x1="165.5" y1="27.0" x2="175.5" y2="27.0" class="l s1" />
+<path d="M184.5 27.0L174.5 22.5L174.5 31.5Z" class="f1" />
+<rect x="371.0" y="2.0" width="162.5" height="50.0" rx="6" class="card" />
+<text x="452.2" y="23.0" class="t b" text-anchor="middle">56×56×128</text>
+<text x="452.2" y="40.0" class="m sm" text-anchor="middle">textures</text>
+<line x1="350.0" y1="27.0" x2="360.0" y2="27.0" class="l s1" />
+<path d="M369.0 27.0L359.0 22.5L359.0 31.5Z" class="f1" />
+<rect x="555.5" y="2.0" width="162.5" height="50.0" rx="6" class="card" />
+<text x="636.8" y="23.0" class="t b" text-anchor="middle">28×28×256</text>
+<text x="636.8" y="40.0" class="m sm" text-anchor="middle">parts</text>
+<line x1="534.5" y1="27.0" x2="544.5" y2="27.0" class="l s1" />
+<path d="M553.5 27.0L543.5 22.5L543.5 31.5Z" class="f1" />
+<rect x="2.0" y="88.0" width="162.5" height="50.0" rx="6" class="card" />
+<text x="83.2" y="109.0" class="t b" text-anchor="middle">7×7×512</text>
+<text x="83.2" y="126.0" class="m sm" text-anchor="middle">objects</text>
+<rect x="186.5" y="88.0" width="162.5" height="50.0" rx="6" class="card" />
+<text x="267.8" y="109.0" class="t b" text-anchor="middle">average</text>
+<text x="267.8" y="126.0" class="m sm" text-anchor="middle">one number per map</text>
+<line x1="165.5" y1="113.0" x2="175.5" y2="113.0" class="l s1" />
+<path d="M184.5 113.0L174.5 108.5L174.5 117.5Z" class="f1" />
+<rect x="371.0" y="88.0" width="162.5" height="50.0" rx="6" class="card" />
+<text x="452.2" y="109.0" class="t b" text-anchor="middle">linear layer</text>
+<text x="452.2" y="126.0" class="m sm" text-anchor="middle">a score per class</text>
+<line x1="350.0" y1="113.0" x2="360.0" y2="113.0" class="l s1" />
+<path d="M369.0 113.0L359.0 108.5L359.0 117.5Z" class="f1" />
+<rect x="555.5" y="88.0" width="162.5" height="50.0" rx="6" class="card" />
+<text x="636.8" y="118.0" class="t b" text-anchor="middle">class</text>
+<line x1="534.5" y1="113.0" x2="544.5" y2="113.0" class="l s1" />
+<path d="M553.5 113.0L543.5 108.5L543.5 117.5Z" class="f1" />
+<path d="M636.8 52.0L636.8 68.0L83.2 68.0L83.2 76.0" class="l s1" />
+<line x1="83.2" y1="74.0" x2="83.2" y2="77.0" class="l s1" />
+<path d="M83.2 86.0L87.7 76.0L78.8 76.0Z" class="f1" />
+</svg>

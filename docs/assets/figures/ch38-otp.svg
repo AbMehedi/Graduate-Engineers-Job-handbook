@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img"><title>Chance of breaking into one account</title><style>
+svg{color-scheme:light dark}
+.bg{fill:#fff}.t{fill:#191919}.m{fill:#666}.g{stroke:#e7e7e7}.ax{stroke:#c2c2c2}
+.ref{stroke:#666;stroke-width:1.5;stroke-dasharray:6 4;fill:none}
+.s1{stroke:#257de0}.s2{stroke:#f47230}.s3{stroke:#00b894}.s0{stroke:#c2c2c2}
+.f1{fill:#257de0}.f2{fill:#f47230}.f3{fill:#00b894}.f0{fill:#e7e7e7}.f9{fill:#b4b4b4}
+.ring{stroke:#fff;stroke-width:2}.card{fill:#fff;stroke:#c2c2c2}
+@media (prefers-color-scheme:dark){
+.bg{fill:#191919}.t{fill:#efefef}.m{fill:#9c9c9c}.g{stroke:#303030}.ax{stroke:#474747}
+.ref{stroke:#9c9c9c}
+.s1{stroke:#338ced}.s2{stroke:#e76624}.s3{stroke:#00a888}.s0{stroke:#474747}
+.f1{fill:#338ced}.f2{fill:#e76624}.f3{fill:#00a888}.f0{fill:#383838}.f9{fill:#5c5c5c}
+.ring{stroke:#191919}.card{fill:#191919;stroke:#474747}}
+text{font:13px system-ui,-apple-system,"Segoe UI",sans-serif}
+.b{font-weight:600}.sm{font-size:12px}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+.l{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+</style><rect width="100%" height="100%" class="bg"/>
+<line x1="64.0" y1="308.0" x2="590.0" y2="308.0" class="g" />
+<text x="56.0" y="312.0" class="m sm" text-anchor="end">0%</text>
+<line x1="64.0" y1="256.8" x2="590.0" y2="256.8" class="g" />
+<text x="56.0" y="260.8" class="m sm" text-anchor="end">5%</text>
+<line x1="64.0" y1="205.6" x2="590.0" y2="205.6" class="g" />
+<text x="56.0" y="209.6" class="m sm" text-anchor="end">10%</text>
+<line x1="64.0" y1="154.4" x2="590.0" y2="154.4" class="g" />
+<text x="56.0" y="158.4" class="m sm" text-anchor="end">15%</text>
+<line x1="64.0" y1="103.2" x2="590.0" y2="103.2" class="g" />
+<text x="56.0" y="107.2" class="m sm" text-anchor="end">20%</text>
+<line x1="64.0" y1="52.0" x2="590.0" y2="52.0" class="g" />
+<text x="56.0" y="56.0" class="m sm" text-anchor="end">25%</text>
+<text x="64.0" y="328.0" class="m sm" text-anchor="middle">0</text>
+<text x="193.7" y="328.0" class="m sm" text-anchor="middle">90</text>
+<text x="323.4" y="328.0" class="m sm" text-anchor="middle">180</text>
+<text x="453.1" y="328.0" class="m sm" text-anchor="middle">270</text>
+<text x="590.0" y="328.0" class="m sm" text-anchor="middle">365</text>
+<line x1="64.0" y1="308.0" x2="590.0" y2="308.0" class="ax" />
+<text x="327.0" y="350.0" class="m" text-anchor="middle">Days</text>
+<text x="8.0" y="20.0" class="m" text-anchor="start">Chance of success</text>
+<path d="M64.0 308.0L69.3 305.3L74.6 302.6L79.9 299.9L85.3 297.2L90.6 294.5L95.9 291.8L101.2 289.1L106.5 286.5L111.8 283.8L117.1 281.2L122.4 278.5L127.8 275.9L133.1 273.3L138.4 270.6L143.7 268.0L149.0 265.4L154.3 262.8L159.6 260.2L164.9 257.6L170.3 255.1L175.6 252.5L180.9 249.9L186.2 247.4L191.5 244.8L196.8 242.2L202.1 239.7L207.5 237.2L212.8 234.6L218.1 232.1L223.4 229.6L228.7 227.1L234.0 224.6L239.3 222.1L244.6 219.6L250.0 217.1L255.3 214.7L260.6 212.2L265.9 209.7L271.2 207.3L276.5 204.8L281.8 202.4L287.2 200.0L292.5 197.5L297.8 195.1L303.1 192.7L308.4 190.3L313.7 187.9L319.0 185.5L324.3 183.1L329.7 180.7L335.0 178.3L340.3 176.0L345.6 173.6L350.9 171.2L356.2 168.9L361.5 166.6L366.8 164.2L372.2 161.9L377.5 159.6L382.8 157.2L388.1 154.9L393.4 152.6L398.7 150.3L404.0 148.0L409.4 145.7L414.7 143.4L420.0 141.2L425.3 138.9L430.6 136.6L435.9 134.4L441.2 132.1L446.5 129.9L451.9 127.6L457.2 125.4L462.5 123.1L467.8 120.9L473.1 118.7L478.4 116.5L483.7 114.3L489.1 112.1L494.4 109.9L499.7 107.7L505.0 105.5L510.3 103.3L515.6 101.2L520.9 99.0L526.2 96.8L531.6 94.7L536.9 92.5L542.2 90.4L547.5 88.2L552.8 86.1L558.1 84.0L563.4 81.9L568.7 79.8L574.1 77.6L579.4 75.5L584.7 73.4L590.0 71.3" class="l s2" />
+<text x="598.0" y="75.3" class="t b" text-anchor="start">720 guesses a day</text>
+<path d="M64.0 308.0L69.3 308.0L74.6 307.9L79.9 307.9L85.3 307.8L90.6 307.8L95.9 307.8L101.2 307.7L106.5 307.7L111.8 307.7L117.1 307.6L122.4 307.6L127.8 307.5L133.1 307.5L138.4 307.5L143.7 307.4L149.0 307.4L154.3 307.4L159.6 307.3L164.9 307.3L170.3 307.2L175.6 307.2L180.9 307.2L186.2 307.1L191.5 307.1L196.8 307.1L202.1 307.0L207.5 307.0L212.8 306.9L218.1 306.9L223.4 306.9L228.7 306.8L234.0 306.8L239.3 306.8L244.6 306.7L250.0 306.7L255.3 306.6L260.6 306.6L265.9 306.6L271.2 306.5L276.5 306.5L281.8 306.5L287.2 306.4L292.5 306.4L297.8 306.3L303.1 306.3L308.4 306.3L313.7 306.2L319.0 306.2L324.3 306.2L329.7 306.1L335.0 306.1L340.3 306.0L345.6 306.0L350.9 306.0L356.2 305.9L361.5 305.9L366.8 305.9L372.2 305.8L377.5 305.8L382.8 305.7L388.1 305.7L393.4 305.7L398.7 305.6L404.0 305.6L409.4 305.5L414.7 305.5L420.0 305.5L425.3 305.4L430.6 305.4L435.9 305.4L441.2 305.3L446.5 305.3L451.9 305.2L457.2 305.2L462.5 305.2L467.8 305.1L473.1 305.1L478.4 305.1L483.7 305.0L489.1 305.0L494.4 304.9L499.7 304.9L505.0 304.9L510.3 304.8L515.6 304.8L520.9 304.8L526.2 304.7L531.6 304.7L536.9 304.6L542.2 304.6L547.5 304.6L552.8 304.5L558.1 304.5L563.4 304.5L568.7 304.4L574.1 304.4L579.4 304.3L584.7 304.3L590.0 304.3" class="l s1" />
+<text x="598.0" y="308.3" class="t b" text-anchor="start">10 guesses a day</text>
+</svg>

@@ -1,0 +1,89 @@
+@import url("https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css");
+
+/* One accent on neutral surfaces. The chart colours in tools/figures.py match. */
+:root,
+[data-md-color-scheme="default"] {
+  --hb-ink: #191919;
+  --hb-muted: #666;
+  --hb-line: #e7e7e7;
+  --hb-soft: #f7f7f7;
+  --hb-page: #fff;
+  --hb-accent: #1b64be;
+}
+[data-md-color-scheme="slate"] {
+  --hb-ink: #efefef;
+  --hb-muted: #9c9c9c;
+  --hb-line: #303030;
+  --hb-soft: #212121;
+  --hb-page: #191919;
+  --hb-accent: #6aabf1;
+  color-scheme: dark;
+}
+[data-md-color-scheme] {
+  --md-default-bg-color: var(--hb-page);
+  --md-typeset-a-color: var(--hb-accent);
+  --md-accent-fg-color: var(--hb-accent);
+  --md-code-bg-color: var(--hb-soft);
+  --md-mermaid-node-bg-color: var(--hb-soft);
+  --md-mermaid-node-fg-color: var(--hb-muted);
+  --md-mermaid-label-bg-color: var(--hb-page);
+  --md-mermaid-label-fg-color: var(--hb-ink);
+  --md-mermaid-edge-color: var(--hb-muted);
+  background-color: var(--hb-page);
+}
+
+/* Reading column */
+.md-typeset { font-size: .8rem; line-height: 1.7; color: var(--hb-ink); }
+.md-typeset h1 { font-weight: 700; font-size: 1.7rem; letter-spacing: -.025em; line-height: 1.2; color: var(--hb-ink); margin-bottom: .8rem; }
+.md-typeset h2 { font-weight: 650; font-size: 1.15rem; letter-spacing: -.015em; margin-top: 2.8rem; padding-top: 1.2rem; border-top: 1px solid var(--hb-line); }
+.md-typeset h3 { font-weight: 600; font-size: .92rem; margin-top: 2rem; }
+.md-typeset .lead { font-size: .95rem; line-height: 1.6; color: var(--hb-muted); }
+.md-typeset .meta { font-size: .7rem; color: var(--hb-muted); }
+
+/* Figures */
+.md-typeset figure { width: 100%; max-width: 100%; margin: 1.8rem 0; }
+.md-typeset figure img { display: block; width: 100%; height: auto; margin: 0; }
+.md-typeset figcaption { max-width: none; margin: .5rem 0 0; font-size: .7rem; font-style: normal; text-align: left; color: var(--hb-muted); }
+.md-typeset .mermaid { text-align: center; }
+
+/* Tables: rules only */
+.md-typeset table:not([class]) { border: 0; border-radius: 0; box-shadow: none; font-size: .7rem; background: none; }
+.md-typeset table:not([class]) th { padding: .5rem .7rem; font-weight: 600; min-width: 0; border-bottom: 1px solid var(--hb-muted); background: none; }
+.md-typeset table:not([class]) td { padding: .5rem .7rem; border-top: 1px solid var(--hb-line); }
+.md-typeset table:not([class]) tr:first-child td { border-top: 0; }
+.md-typeset table:not([class]) tbody tr:hover { background: none; box-shadow: none; }
+
+/* Display maths scrolls inside its own box on small screens */
+.md-typeset div.arithmatex { overflow-x: auto; overflow-y: hidden; margin: 1rem 0; padding: .1rem 0; }
+.md-typeset .katex { font-size: 1.08em; }
+.md-typeset .katex-display { margin: 0; padding: .3rem 0; }
+
+/* Interview questions read as a plain list of prompts */
+.md-typeset details.question { margin: 0; border: 0; border-top: 1px solid var(--hb-line); border-radius: 0; box-shadow: none; background: none; font-size: .8rem; }
+.md-typeset details.question > summary { background: none; font-weight: 500; }
+.md-typeset details.question + :not(details) { margin-top: 1.6rem; }
+
+/* Header and buttons */
+.md-header { background-color: var(--hb-page); backdrop-filter: none; }
+.md-typeset .md-button { border-radius: .3rem; font-weight: 500; margin-right: .3rem; }
+.md-typeset .md-button--primary,
+.md-typeset .md-button--primary:is(:hover, :focus) { background-color: var(--hb-ink); border-color: var(--hb-ink); color: var(--hb-page); }
+
+/* Callouts: a rule at the side, no fill, so only the content stands out */
+.md-typeset :is(.admonition, details):not(.question) {
+  margin: 1.6rem 0; padding: .1rem 0 .1rem 1.1rem;
+  border: 0; border-left: 2px solid var(--hb-line); border-radius: 0;
+  background: none; box-shadow: none; font-size: .77rem;
+}
+.md-typeset .admonition.example { border-left-color: var(--hb-accent); }
+.md-typeset .admonition.warning { border-left-color: #f18a59; }
+.md-typeset :is(.admonition, details):not(.question) > :is(.admonition-title, summary) { margin: 0; padding-left: 0; background: none; font-weight: 600; }
+.md-typeset :is(.admonition, details):not(.question) > :is(.admonition-title, summary)::before { display: none; }
+/* KaTeX leaves an inline wrapper that adds an empty line above and below */
+.md-typeset div.arithmatex > * { display: block; width: auto; padding: 0; }
+
+/* Neutral chevrons and no icon on interview questions */
+.md-typeset details > summary::after { background-color: var(--hb-muted); }
+.md-typeset details.question > summary { padding-left: .1rem; }
+.md-typeset details.question > summary::before { display: none; }
+.md-typeset details.question > :not(summary) { padding-left: .1rem; }

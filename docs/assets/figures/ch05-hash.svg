@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 262" width="720" height="262" role="img"><title>A hash table with separate chaining</title><style>
+svg{color-scheme:light dark}
+.bg{fill:#fff}.t{fill:#191919}.m{fill:#666}.g{stroke:#e7e7e7}.ax{stroke:#c2c2c2}
+.ref{stroke:#666;stroke-width:1.5;stroke-dasharray:6 4;fill:none}
+.s1{stroke:#257de0}.s2{stroke:#f47230}.s3{stroke:#00b894}.s0{stroke:#c2c2c2}
+.f1{fill:#257de0}.f2{fill:#f47230}.f3{fill:#00b894}.f0{fill:#e7e7e7}.f9{fill:#b4b4b4}
+.ring{stroke:#fff;stroke-width:2}.card{fill:#fff;stroke:#c2c2c2}
+@media (prefers-color-scheme:dark){
+.bg{fill:#191919}.t{fill:#efefef}.m{fill:#9c9c9c}.g{stroke:#303030}.ax{stroke:#474747}
+.ref{stroke:#9c9c9c}
+.s1{stroke:#338ced}.s2{stroke:#e76624}.s3{stroke:#00a888}.s0{stroke:#474747}
+.f1{fill:#338ced}.f2{fill:#e76624}.f3{fill:#00a888}.f0{fill:#383838}.f9{fill:#5c5c5c}
+.ring{stroke:#191919}.card{fill:#191919;stroke:#474747}}
+text{font:13px system-ui,-apple-system,"Segoe UI",sans-serif}
+.b{font-weight:600}.sm{font-size:12px}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+.l{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+</style><rect width="100%" height="100%" class="bg"/>
+<text x="48.0" y="26.0" class="t mono" text-anchor="start">hash(“alice”) = 9817263</text>
+<text x="258.0" y="26.0" class="t mono" text-anchor="start">→   9817263 mod 8 = 7</text>
+<text x="458.0" y="26.0" class="t mono" text-anchor="start">→   bucket 7</text>
+<text x="87.0" y="62.0" class="m sm" text-anchor="middle">0</text>
+<rect x="49.0" y="70.0" width="76.0" height="34.0" rx="4" class="card" />
+<text x="87.0" y="92.0" class="m sm" text-anchor="middle">empty</text>
+<text x="165.0" y="62.0" class="m sm" text-anchor="middle">1</text>
+<rect x="127.0" y="70.0" width="76.0" height="34.0" rx="4" class="card" />
+<text x="165.0" y="92.0" class="m sm" text-anchor="middle">empty</text>
+<text x="243.0" y="62.0" class="m sm" text-anchor="middle">2</text>
+<rect x="205.0" y="70.0" width="76.0" height="34.0" rx="4" class="card" />
+<circle cx="243.0" cy="87.0" r="5" class="f1 ring"/>
+<line x1="243.0" y1="91.0" x2="243.0" y2="121.0" class="l s0" />
+<path d="M243.0 130.0L247.5 120.0L238.5 120.0Z" class="f9" />
+<rect x="211.0" y="130.0" width="64.0" height="30.0" rx="15" class="card" />
+<text x="243.0" y="150.0" class="t sm" text-anchor="middle">bob</text>
+<text x="321.0" y="62.0" class="m sm" text-anchor="middle">3</text>
+<rect x="283.0" y="70.0" width="76.0" height="34.0" rx="4" class="card" />
+<text x="321.0" y="92.0" class="m sm" text-anchor="middle">empty</text>
+<text x="399.0" y="62.0" class="m sm" text-anchor="middle">4</text>
+<rect x="361.0" y="70.0" width="76.0" height="34.0" rx="4" class="card" />
+<circle cx="399.0" cy="87.0" r="5" class="f1 ring"/>
+<line x1="399.0" y1="91.0" x2="399.0" y2="121.0" class="l s0" />
+<path d="M399.0 130.0L403.5 120.0L394.5 120.0Z" class="f9" />
+<rect x="367.0" y="130.0" width="64.0" height="30.0" rx="15" class="card" />
+<text x="399.0" y="150.0" class="t sm" text-anchor="middle">carol</text>
+<text x="477.0" y="62.0" class="m sm" text-anchor="middle">5</text>
+<rect x="439.0" y="70.0" width="76.0" height="34.0" rx="4" class="card" />
+<text x="477.0" y="92.0" class="m sm" text-anchor="middle">empty</text>
+<text x="555.0" y="62.0" class="m sm" text-anchor="middle">6</text>
+<rect x="517.0" y="70.0" width="76.0" height="34.0" rx="4" class="card" />
+<text x="555.0" y="92.0" class="m sm" text-anchor="middle">empty</text>
+<text x="633.0" y="62.0" class="m sm" text-anchor="middle">7</text>
+<rect x="595.0" y="70.0" width="76.0" height="34.0" rx="4" class="card" />
+<circle cx="633.0" cy="87.0" r="5" class="f1 ring"/>
+<line x1="633.0" y1="91.0" x2="633.0" y2="121.0" class="l s0" />
+<path d="M633.0 130.0L637.5 120.0L628.5 120.0Z" class="f9" />
+<rect x="601.0" y="130.0" width="64.0" height="30.0" rx="15" class="card" />
+<text x="633.0" y="150.0" class="t sm" text-anchor="middle">alice</text>
+<line x1="633.0" y1="160.0" x2="633.0" y2="177.0" class="l s0" />
+<path d="M633.0 186.0L637.5 176.0L628.5 176.0Z" class="f9" />
+<rect x="601.0" y="186.0" width="64.0" height="30.0" rx="15" class="card" />
+<text x="633.0" y="206.0" class="t sm" text-anchor="middle">dave</text>
+<text x="48.0" y="244.0" class="m" text-anchor="start">4 items ÷ 8 buckets = load factor 0.5. “alice” and “dave” collide and share a chain.</text>
+</svg>

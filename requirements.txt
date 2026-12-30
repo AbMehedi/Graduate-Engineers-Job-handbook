@@ -1,0 +1,14 @@
+# The website
+zensical==0.1.8
+
+# The examples. Exact versions, because their output is compared with the pages.
+numpy==2.6.0
+scipy==1.18.1
+scikit-learn==1.10.0
+fastapi==0.170.6
+starlette==1.11.2
+httpx==0.29.0
+pydantic==2.14.4
+hypothesis==6.179.0
+cryptography==51.0.1
+pyjwt==2.15.1

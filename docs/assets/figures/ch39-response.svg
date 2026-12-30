@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 54" width="720" height="54" role="img"><title>The phases of incident response</title><style>
+svg{color-scheme:light dark}
+.bg{fill:#fff}.t{fill:#191919}.m{fill:#666}.g{stroke:#e7e7e7}.ax{stroke:#c2c2c2}
+.ref{stroke:#666;stroke-width:1.5;stroke-dasharray:6 4;fill:none}
+.s1{stroke:#257de0}.s2{stroke:#f47230}.s3{stroke:#00b894}.s0{stroke:#c2c2c2}
+.f1{fill:#257de0}.f2{fill:#f47230}.f3{fill:#00b894}.f0{fill:#e7e7e7}.f9{fill:#b4b4b4}
+.ring{stroke:#fff;stroke-width:2}.card{fill:#fff;stroke:#c2c2c2}
+@media (prefers-color-scheme:dark){
+.bg{fill:#191919}.t{fill:#efefef}.m{fill:#9c9c9c}.g{stroke:#303030}.ax{stroke:#474747}
+.ref{stroke:#9c9c9c}
+.s1{stroke:#338ced}.s2{stroke:#e76624}.s3{stroke:#00a888}.s0{stroke:#474747}
+.f1{fill:#338ced}.f2{fill:#e76624}.f3{fill:#00a888}.f0{fill:#383838}.f9{fill:#5c5c5c}
+.ring{stroke:#191919}.card{fill:#191919;stroke:#474747}}
+text{font:13px system-ui,-apple-system,"Segoe UI",sans-serif}
+.b{font-weight:600}.sm{font-size:12px}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+.l{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+</style><rect width="100%" height="100%" class="bg"/>
+<rect x="2.0" y="2.0" width="101.0" height="50.0" rx="6" class="card" />
+<text x="52.5" y="32.0" class="t b" text-anchor="middle">Prepare</text>
+<rect x="125.0" y="2.0" width="101.0" height="50.0" rx="6" class="card" />
+<text x="175.5" y="23.0" class="t b" text-anchor="middle">Detect</text>
+<text x="175.5" y="40.0" class="m sm" text-anchor="middle">and analyse</text>
+<line x1="104.0" y1="27.0" x2="114.0" y2="27.0" class="l s1" />
+<path d="M123.0 27.0L113.0 22.5L113.0 31.5Z" class="f1" />
+<rect x="248.0" y="2.0" width="101.0" height="50.0" rx="6" class="card" />
+<text x="298.5" y="32.0" class="t b" text-anchor="middle">Contain</text>
+<line x1="227.0" y1="27.0" x2="237.0" y2="27.0" class="l s1" />
+<path d="M246.0 27.0L236.0 22.5L236.0 31.5Z" class="f1" />
+<rect x="371.0" y="2.0" width="101.0" height="50.0" rx="6" class="card" />
+<text x="421.5" y="32.0" class="t b" text-anchor="middle">Remove</text>
+<line x1="350.0" y1="27.0" x2="360.0" y2="27.0" class="l s1" />
+<path d="M369.0 27.0L359.0 22.5L359.0 31.5Z" class="f1" />
+<rect x="494.0" y="2.0" width="101.0" height="50.0" rx="6" class="card" />
+<text x="544.5" y="32.0" class="t b" text-anchor="middle">Recover</text>
+<line x1="473.0" y1="27.0" x2="483.0" y2="27.0" class="l s1" />
+<path d="M492.0 27.0L482.0 22.5L482.0 31.5Z" class="f1" />
+<rect x="617.0" y="2.0" width="101.0" height="50.0" rx="6" class="card" />
+<text x="667.5" y="23.0" class="t b" text-anchor="middle">Review</text>
+<text x="667.5" y="40.0" class="m sm" text-anchor="middle">then prepare</text>
+<line x1="596.0" y1="27.0" x2="606.0" y2="27.0" class="l s1" />
+<path d="M615.0 27.0L605.0 22.5L605.0 31.5Z" class="f1" />
+</svg>

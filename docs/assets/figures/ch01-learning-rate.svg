@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img"><title>Loss per step for three learning rates</title><style>
+svg{color-scheme:light dark}
+.bg{fill:#fff}.t{fill:#191919}.m{fill:#666}.g{stroke:#e7e7e7}.ax{stroke:#c2c2c2}
+.ref{stroke:#666;stroke-width:1.5;stroke-dasharray:6 4;fill:none}
+.s1{stroke:#257de0}.s2{stroke:#f47230}.s3{stroke:#00b894}.s0{stroke:#c2c2c2}
+.f1{fill:#257de0}.f2{fill:#f47230}.f3{fill:#00b894}.f0{fill:#e7e7e7}.f9{fill:#b4b4b4}
+.ring{stroke:#fff;stroke-width:2}.card{fill:#fff;stroke:#c2c2c2}
+@media (prefers-color-scheme:dark){
+.bg{fill:#191919}.t{fill:#efefef}.m{fill:#9c9c9c}.g{stroke:#303030}.ax{stroke:#474747}
+.ref{stroke:#9c9c9c}
+.s1{stroke:#338ced}.s2{stroke:#e76624}.s3{stroke:#00a888}.s0{stroke:#474747}
+.f1{fill:#338ced}.f2{fill:#e76624}.f3{fill:#00a888}.f0{fill:#383838}.f9{fill:#5c5c5c}
+.ring{stroke:#191919}.card{fill:#191919;stroke:#474747}}
+text{font:13px system-ui,-apple-system,"Segoe UI",sans-serif}
+.b{font-weight:600}.sm{font-size:12px}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+.l{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+</style><rect width="100%" height="100%" class="bg"/>
+<line x1="64.0" y1="308.0" x2="696.0" y2="308.0" class="g" />
+<text x="56.0" y="312.0" class="m sm" text-anchor="end">1</text>
+<line x1="64.0" y1="222.7" x2="696.0" y2="222.7" class="g" />
+<text x="56.0" y="226.7" class="m sm" text-anchor="end">100</text>
+<line x1="64.0" y1="137.3" x2="696.0" y2="137.3" class="g" />
+<text x="56.0" y="141.3" class="m sm" text-anchor="end">10K</text>
+<line x1="64.0" y1="52.0" x2="696.0" y2="52.0" class="g" />
+<text x="56.0" y="56.0" class="m sm" text-anchor="end">1M</text>
+<text x="64.0" y="328.0" class="m sm" text-anchor="middle">0</text>
+<text x="222.0" y="328.0" class="m sm" text-anchor="middle">10</text>
+<text x="380.0" y="328.0" class="m sm" text-anchor="middle">20</text>
+<text x="538.0" y="328.0" class="m sm" text-anchor="middle">30</text>
+<text x="696.0" y="328.0" class="m sm" text-anchor="middle">40</text>
+<line x1="64.0" y1="308.0" x2="696.0" y2="308.0" class="ax" />
+<text x="380.0" y="350.0" class="m" text-anchor="middle">Gradient-descent step</text>
+<text x="8.0" y="20.0" class="m" text-anchor="start">Mean squared error (log scale)</text>
+<path d="M64.0 190.9L79.8 193.4L95.6 195.9L111.4 198.3L127.2 200.8L143.0 203.2L158.8 205.7L174.6 208.1L190.4 210.5L206.2 212.9L222.0 215.2L237.8 217.6L253.6 219.9L269.4 222.2L285.2 224.4L301.0 226.7L316.8 228.9L332.6 231.0L348.4 233.1L364.2 235.1L380.0 237.1L395.8 239.0L411.6 240.9L427.4 242.6L443.2 244.4L459.0 246.0L474.8 247.5L490.6 249.0L506.4 250.4L522.2 251.7L538.0 252.9L553.8 254.0L569.6 255.1L585.4 256.0L601.2 256.9L617.0 257.7L632.8 258.5L648.6 259.1L664.4 259.7L680.2 260.3L696.0 260.8" class="l s3" />
+<path d="M64.0 190.9L79.8 228.5L95.6 254.6L111.4 262.9L127.2 264.2L143.0 264.5L158.8 264.7L174.6 264.8L190.4 265.0L206.2 265.1L222.0 265.2L237.8 265.4L253.6 265.5L269.4 265.7L285.2 265.8L301.0 265.9L316.8 266.1L332.6 266.2L348.4 266.3L364.2 266.5L380.0 266.6L395.8 266.7L411.6 266.9L427.4 267.0L443.2 267.1L459.0 267.3L474.8 267.4L490.6 267.5L506.4 267.7L522.2 267.8L538.0 267.9L553.8 268.1L569.6 268.2L585.4 268.3L601.2 268.5L617.0 268.6L632.8 268.7L648.6 268.9L664.4 269.0L680.2 269.1L696.0 269.3" class="l s1" />
+<path d="M64.0 190.9L79.8 160.2L95.6 129.3L111.4 98.3L127.2 67.3L135.0 52.0" class="l s2" />
+<line x1="64.0" y1="38.0" x2="82.0" y2="38.0" class="l s3" />
+<text x="89.0" y="42.0" class="m" text-anchor="start">η = 0.001 crawls</text>
+<line x1="224.2" y1="38.0" x2="242.2" y2="38.0" class="l s1" />
+<text x="249.2" y="42.0" class="m" text-anchor="start">η = 0.01 converges</text>
+<line x1="398.8" y1="38.0" x2="416.8" y2="38.0" class="l s2" />
+<text x="423.8" y="42.0" class="m" text-anchor="start">η = 0.05 diverges</text>
+</svg>

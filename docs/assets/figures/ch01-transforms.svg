@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 252" width="720" height="252" role="img"><title>What three matrices do to the same shape</title><style>
+svg{color-scheme:light dark}
+.bg{fill:#fff}.t{fill:#191919}.m{fill:#666}.g{stroke:#e7e7e7}.ax{stroke:#c2c2c2}
+.ref{stroke:#666;stroke-width:1.5;stroke-dasharray:6 4;fill:none}
+.s1{stroke:#257de0}.s2{stroke:#f47230}.s3{stroke:#00b894}.s0{stroke:#c2c2c2}
+.f1{fill:#257de0}.f2{fill:#f47230}.f3{fill:#00b894}.f0{fill:#e7e7e7}.f9{fill:#b4b4b4}
+.ring{stroke:#fff;stroke-width:2}.card{fill:#fff;stroke:#c2c2c2}
+@media (prefers-color-scheme:dark){
+.bg{fill:#191919}.t{fill:#efefef}.m{fill:#9c9c9c}.g{stroke:#303030}.ax{stroke:#474747}
+.ref{stroke:#9c9c9c}
+.s1{stroke:#338ced}.s2{stroke:#e76624}.s3{stroke:#00a888}.s0{stroke:#474747}
+.f1{fill:#338ced}.f2{fill:#e76624}.f3{fill:#00a888}.f0{fill:#383838}.f9{fill:#5c5c5c}
+.ring{stroke:#191919}.card{fill:#191919;stroke:#474747}}
+text{font:13px system-ui,-apple-system,"Segoe UI",sans-serif}
+.b{font-weight:600}.sm{font-size:12px}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+.l{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+</style><rect width="100%" height="100%" class="bg"/>
+<line x1="68.0" y1="204.0" x2="68.0" y2="74.0" class="g" />
+<line x1="120.0" y1="204.0" x2="120.0" y2="74.0" class="g" />
+<line x1="172.0" y1="204.0" x2="172.0" y2="74.0" class="g" />
+<line x1="224.0" y1="204.0" x2="224.0" y2="74.0" class="g" />
+<line x1="42.0" y1="178.0" x2="224.0" y2="178.0" class="ax" />
+<line x1="42.0" y1="126.0" x2="224.0" y2="126.0" class="g" />
+<line x1="42.0" y1="74.0" x2="224.0" y2="74.0" class="g" />
+<line x1="120.0" y1="204.0" x2="120.0" y2="74.0" class="ax" />
+<path d="M120.0 178.0L172.0 178.0L172.0 157.2L140.8 157.2L140.8 126.0L120.0 126.0Z" class="f1" opacity=".18"/>
+<line x1="120.0" y1="178.0" x2="163.0" y2="178.0" class="l s1" />
+<path d="M172.0 178.0L162.0 173.5L162.0 182.5Z" class="f1" />
+<line x1="120.0" y1="178.0" x2="120.0" y2="135.0" class="l s2" />
+<path d="M120.0 126.0L115.5 136.0L124.5 136.0Z" class="f2" />
+<text x="133.0" y="28.0" class="t b" text-anchor="middle">Original</text>
+<text x="133.0" y="48.0" class="m sm mono" text-anchor="middle">I = [1 0; 0 1]</text>
+<line x1="303.0" y1="204.0" x2="303.0" y2="74.0" class="g" />
+<line x1="355.0" y1="204.0" x2="355.0" y2="74.0" class="g" />
+<line x1="407.0" y1="204.0" x2="407.0" y2="74.0" class="g" />
+<line x1="459.0" y1="204.0" x2="459.0" y2="74.0" class="g" />
+<line x1="277.0" y1="178.0" x2="459.0" y2="178.0" class="ax" />
+<line x1="277.0" y1="126.0" x2="459.0" y2="126.0" class="g" />
+<line x1="277.0" y1="74.0" x2="459.0" y2="74.0" class="g" />
+<line x1="355.0" y1="204.0" x2="355.0" y2="74.0" class="ax" />
+<path d="M355.0 178.0L355.0 126.0L334.2 126.0L334.2 157.2L303.0 157.2L303.0 178.0Z" class="f1" opacity=".18"/>
+<line x1="355.0" y1="178.0" x2="355.0" y2="135.0" class="l s1" />
+<path d="M355.0 126.0L350.5 136.0L359.5 136.0Z" class="f1" />
+<line x1="355.0" y1="178.0" x2="312.0" y2="178.0" class="l s2" />
+<path d="M303.0 178.0L313.0 182.5L313.0 173.5Z" class="f2" />
+<text x="368.0" y="28.0" class="t b" text-anchor="middle">Rotate 90°</text>
+<text x="368.0" y="48.0" class="m sm mono" text-anchor="middle">R = [0 −1; 1 0]</text>
+<line x1="538.0" y1="204.0" x2="538.0" y2="74.0" class="g" />
+<line x1="590.0" y1="204.0" x2="590.0" y2="74.0" class="g" />
+<line x1="642.0" y1="204.0" x2="642.0" y2="74.0" class="g" />
+<line x1="694.0" y1="204.0" x2="694.0" y2="74.0" class="g" />
+<line x1="512.0" y1="178.0" x2="694.0" y2="178.0" class="ax" />
+<line x1="512.0" y1="126.0" x2="694.0" y2="126.0" class="g" />
+<line x1="512.0" y1="74.0" x2="694.0" y2="74.0" class="g" />
+<line x1="590.0" y1="204.0" x2="590.0" y2="74.0" class="ax" />
+<path d="M590.0 178.0L694.0 178.0L694.0 157.2L631.6 157.2L631.6 126.0L590.0 126.0Z" class="f1" opacity=".18"/>
+<line x1="590.0" y1="178.0" x2="685.0" y2="178.0" class="l s1" />
+<path d="M694.0 178.0L684.0 173.5L684.0 182.5Z" class="f1" />
+<line x1="590.0" y1="178.0" x2="590.0" y2="135.0" class="l s2" />
+<path d="M590.0 126.0L585.5 136.0L594.5 136.0Z" class="f2" />
+<text x="603.0" y="28.0" class="t b" text-anchor="middle">Stretch x by 2</text>
+<text x="603.0" y="48.0" class="m sm mono" text-anchor="middle">S = [2 0; 0 1]</text>
+<line x1="226.0" y1="234.0" x2="244.0" y2="234.0" class="l s1" />
+<text x="251.0" y="238.0" class="m" text-anchor="start">image of (1, 0)</text>
+<line x1="379.0" y1="234.0" x2="397.0" y2="234.0" class="l s2" />
+<text x="404.0" y="238.0" class="m" text-anchor="start">image of (0, 1)</text>
+</svg>

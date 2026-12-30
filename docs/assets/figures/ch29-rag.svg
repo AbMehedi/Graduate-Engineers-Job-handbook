@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 188" width="720" height="188" role="img"><title>Retrieval-augmented generation</title><style>
+svg{color-scheme:light dark}
+.bg{fill:#fff}.t{fill:#191919}.m{fill:#666}.g{stroke:#e7e7e7}.ax{stroke:#c2c2c2}
+.ref{stroke:#666;stroke-width:1.5;stroke-dasharray:6 4;fill:none}
+.s1{stroke:#257de0}.s2{stroke:#f47230}.s3{stroke:#00b894}.s0{stroke:#c2c2c2}
+.f1{fill:#257de0}.f2{fill:#f47230}.f3{fill:#00b894}.f0{fill:#e7e7e7}.f9{fill:#b4b4b4}
+.ring{stroke:#fff;stroke-width:2}.card{fill:#fff;stroke:#c2c2c2}
+@media (prefers-color-scheme:dark){
+.bg{fill:#191919}.t{fill:#efefef}.m{fill:#9c9c9c}.g{stroke:#303030}.ax{stroke:#474747}
+.ref{stroke:#9c9c9c}
+.s1{stroke:#338ced}.s2{stroke:#e76624}.s3{stroke:#00a888}.s0{stroke:#474747}
+.f1{fill:#338ced}.f2{fill:#e76624}.f3{fill:#00a888}.f0{fill:#383838}.f9{fill:#5c5c5c}
+.ring{stroke:#191919}.card{fill:#191919;stroke:#474747}}
+text{font:13px system-ui,-apple-system,"Segoe UI",sans-serif}
+.b{font-weight:600}.sm{font-size:12px}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+.l{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+</style><rect width="100%" height="100%" class="bg"/>
+<text x="2.0" y="16.0" class="t b" text-anchor="start">Offline, once per document</text>
+<rect x="2.0" y="26.0" width="101.0" height="50.0" rx="6" class="card" />
+<text x="52.5" y="56.0" class="t b" text-anchor="middle">documents</text>
+<rect x="125.0" y="26.0" width="101.0" height="50.0" rx="6" class="card" />
+<text x="175.5" y="56.0" class="t b" text-anchor="middle">chunks</text>
+<line x1="104.0" y1="51.0" x2="114.0" y2="51.0" class="l s1" />
+<path d="M123.0 51.0L113.0 46.5L113.0 55.5Z" class="f1" />
+<rect x="248.0" y="26.0" width="101.0" height="50.0" rx="6" class="card" />
+<text x="298.5" y="56.0" class="t b" text-anchor="middle">embed</text>
+<line x1="227.0" y1="51.0" x2="237.0" y2="51.0" class="l s1" />
+<path d="M246.0 51.0L236.0 46.5L236.0 55.5Z" class="f1" />
+<rect x="371.0" y="26.0" width="101.0" height="50.0" rx="6" class="card" />
+<text x="421.5" y="47.0" class="t b" text-anchor="middle">index</text>
+<text x="421.5" y="64.0" class="m sm" text-anchor="middle">and metadata</text>
+<line x1="350.0" y1="51.0" x2="360.0" y2="51.0" class="l s1" />
+<path d="M369.0 51.0L359.0 46.5L359.0 55.5Z" class="f1" />
+<text x="2.0" y="126.0" class="t b" text-anchor="start">Online, for each question</text>
+<rect x="2.0" y="136.0" width="101.0" height="50.0" rx="6" class="card" />
+<text x="52.5" y="166.0" class="t b" text-anchor="middle">question</text>
+<rect x="125.0" y="136.0" width="101.0" height="50.0" rx="6" class="card" />
+<text x="175.5" y="157.0" class="t b" text-anchor="middle">search</text>
+<text x="175.5" y="174.0" class="m sm" text-anchor="middle">meaning, words</text>
+<line x1="104.0" y1="161.0" x2="114.0" y2="161.0" class="l s1" />
+<path d="M123.0 161.0L113.0 156.5L113.0 165.5Z" class="f1" />
+<rect x="248.0" y="136.0" width="101.0" height="50.0" rx="6" class="card" />
+<text x="298.5" y="166.0" class="t b" text-anchor="middle">rerank</text>
+<line x1="227.0" y1="161.0" x2="237.0" y2="161.0" class="l s1" />
+<path d="M246.0 161.0L236.0 156.5L236.0 165.5Z" class="f1" />
+<rect x="371.0" y="136.0" width="101.0" height="50.0" rx="6" class="card" />
+<text x="421.5" y="157.0" class="t b" text-anchor="middle">prompt</text>
+<text x="421.5" y="174.0" class="m sm" text-anchor="middle">with sources</text>
+<line x1="350.0" y1="161.0" x2="360.0" y2="161.0" class="l s1" />
+<path d="M369.0 161.0L359.0 156.5L359.0 165.5Z" class="f1" />
+<rect x="494.0" y="136.0" width="101.0" height="50.0" rx="6" class="card" />
+<text x="544.5" y="166.0" class="t b" text-anchor="middle">LLM</text>
+<line x1="473.0" y1="161.0" x2="483.0" y2="161.0" class="l s1" />
+<path d="M492.0 161.0L482.0 156.5L482.0 165.5Z" class="f1" />
+<rect x="617.0" y="136.0" width="101.0" height="50.0" rx="6" class="card" />
+<text x="667.5" y="157.0" class="t b" text-anchor="middle">answer</text>
+<text x="667.5" y="174.0" class="m sm" text-anchor="middle">cites sources</text>
+<line x1="596.0" y1="161.0" x2="606.0" y2="161.0" class="l s1" />
+<path d="M615.0 161.0L605.0 156.5L605.0 165.5Z" class="f1" />
+<path d="M421.5 76.0L421.5 90.0L175.5 90.0L175.5 124.0" class="l s2" />
+<line x1="175.5" y1="122.0" x2="175.5" y2="125.0" class="l s2" />
+<path d="M175.5 134.0L180.0 124.0L171.0 124.0Z" class="f2" />
+</svg>

@@ -1,0 +1,137 @@
+[project]
+site_name = "The Graduate Engineer's Handbook"
+site_author = "Mehedi"
+site_description = "Concepts, worked maths, tested code and interview questions for software, AI, infrastructure and security engineers."
+copyright = "© 2026 Mehedi. Licensed under <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/\">CC BY-NC-SA 4.0</a>."
+
+site_url = "https://abmehedi.github.io/Graduate-Engineers-Job-handbook/"
+repo_url = "https://github.com/AbMehedi/Graduate-Engineers-Job-handbook"
+repo_name = "AbMehedi/Graduate-Engineers-Job-handbook"
+
+extra_css = ["stylesheets/extra.css"]
+extra_javascript = [
+  "https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js",
+  "https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/auto-render.min.js",
+  "javascripts/katex.js",
+]
+
+nav = [
+  { "Home" = "index.md" },
+  { "How to use this book" = "how-to-use.md" },
+  { "I. Foundations" = [
+    { "1. Mathematics" = "part-1/01-mathematics.md" },
+    { "2. Discrete mathematics" = "part-1/02-discrete-mathematics.md" },
+    { "3. Probability and statistics" = "part-1/03-probability-statistics.md" },
+    { "4. Complexity" = "part-1/04-complexity.md" },
+    { "5. Data structures" = "part-1/05-data-structures.md" },
+  ] },
+  { "II. Computer Systems" = [
+    { "6. Computer architecture" = "part-2/06-computer-architecture.md" },
+    { "7. Operating systems" = "part-2/07-operating-systems.md" },
+    { "8. Concurrency" = "part-2/08-concurrency.md" },
+    { "9. Memory management" = "part-2/09-memory-management.md" },
+    { "10. Computer networks" = "part-2/10-computer-networks.md" },
+    { "11. Distributed systems" = "part-2/11-distributed-systems.md" },
+  ] },
+  { "III. Software Engineering" = [
+    { "12. Programming languages" = "part-3/12-programming-languages.md" },
+    { "13. OOP and functional" = "part-3/13-oop-and-fp.md" },
+    { "14. Architecture and patterns" = "part-3/14-software-architecture.md" },
+    { "15. Databases" = "part-3/15-databases.md" },
+    { "16. Transactions" = "part-3/16-transactions.md" },
+    { "17. API design" = "part-3/17-api-design.md" },
+    { "18. Testing" = "part-3/18-testing.md" },
+    { "19. Version control" = "part-3/19-version-control.md" },
+  ] },
+  { "IV. Infrastructure" = [
+    { "20. Linux" = "part-4/20-linux.md" },
+    { "21. Shell" = "part-4/21-shell.md" },
+    { "22. Containers" = "part-4/22-containers.md" },
+    { "23. Cloud" = "part-4/23-cloud.md" },
+    { "24. CI/CD and IaC" = "part-4/24-cicd-iac.md" },
+    { "25. Reliability" = "part-4/25-reliability.md" },
+  ] },
+  { "V. AI and Computing" = [
+    { "26. AI foundations" = "part-5/26-ai-foundations.md" },
+    { "27. Machine learning" = "part-5/27-machine-learning.md" },
+    { "28. Deep learning" = "part-5/28-deep-learning.md" },
+    { "29. NLP" = "part-5/29-nlp.md" },
+    { "30. Computer vision" = "part-5/30-computer-vision.md" },
+    { "31. Numerical methods" = "part-5/31-numerical-methods.md" },
+    { "32. Experimental design" = "part-5/32-experimental-design.md" },
+  ] },
+  { "VI. Security" = [
+    { "33. Security fundamentals" = "part-6/33-security-fundamentals.md" },
+    { "34. Cryptography" = "part-6/34-cryptography.md" },
+    { "35. Network security" = "part-6/35-network-security.md" },
+    { "36. Web security" = "part-6/36-web-security.md" },
+    { "37. OS security" = "part-6/37-os-security.md" },
+    { "38. Identity and access" = "part-6/38-iam.md" },
+    { "39. Threats and incidents" = "part-6/39-threat-modelling.md" },
+  ] },
+  { "VII. Professional Skills" = [
+    { "40. System design" = "part-7/40-system-design.md" },
+    { "41. Documentation" = "part-7/41-documentation.md" },
+    { "42. Research" = "part-7/42-research.md" },
+    { "43. Ethics" = "part-7/43-ethics.md" },
+    { "44. Interviews" = "part-7/44-interviews.md" },
+  ] },
+  { "VIII. Integration" = [
+    { "45. How it connects" = "part-8/45-connections.md" },
+    { "46. Case studies" = "part-8/46-case-studies.md" },
+    { "47. Readiness" = "part-8/47-readiness.md" },
+  ] },
+  { "Appendices" = [
+    { "A. Study plan" = "appendix/a-study-plan.md" },
+    { "B. Projects" = "appendix/b-projects.md" },
+    { "C. References" = "appendix/c-references.md" },
+    { "Final objective" = "appendix/final-objective.md" },
+  ] },
+]
+
+[project.theme]
+language = "en"
+features = [
+  "content.code.copy",
+  "content.tooltips",
+  "navigation.footer",
+  "navigation.sections",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "toc.follow",
+]
+
+[project.theme.font]
+text = "Inter"
+code = "JetBrains Mono"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"
+
+[project.markdown_extensions]
+admonition = {}
+attr_list = {}
+md_in_html = {}
+tables = {}
+toc.permalink = true
+pymdownx.arithmatex.generic = true
+pymdownx.betterem = {}
+pymdownx.details = {}
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+pymdownx.tasklist.custom_checkbox = true
+pymdownx.tasklist.clickable_checkbox = true
+pymdownx.tabbed.alternate_style = true

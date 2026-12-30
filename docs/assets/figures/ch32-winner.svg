@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img"><title>Expected best validation score</title><style>
+svg{color-scheme:light dark}
+.bg{fill:#fff}.t{fill:#191919}.m{fill:#666}.g{stroke:#e7e7e7}.ax{stroke:#c2c2c2}
+.ref{stroke:#666;stroke-width:1.5;stroke-dasharray:6 4;fill:none}
+.s1{stroke:#257de0}.s2{stroke:#f47230}.s3{stroke:#00b894}.s0{stroke:#c2c2c2}
+.f1{fill:#257de0}.f2{fill:#f47230}.f3{fill:#00b894}.f0{fill:#e7e7e7}.f9{fill:#b4b4b4}
+.ring{stroke:#fff;stroke-width:2}.card{fill:#fff;stroke:#c2c2c2}
+@media (prefers-color-scheme:dark){
+.bg{fill:#191919}.t{fill:#efefef}.m{fill:#9c9c9c}.g{stroke:#303030}.ax{stroke:#474747}
+.ref{stroke:#9c9c9c}
+.s1{stroke:#338ced}.s2{stroke:#e76624}.s3{stroke:#00a888}.s0{stroke:#474747}
+.f1{fill:#338ced}.f2{fill:#e76624}.f3{fill:#00a888}.f0{fill:#383838}.f9{fill:#5c5c5c}
+.ring{stroke:#191919}.card{fill:#191919;stroke:#474747}}
+text{font:13px system-ui,-apple-system,"Segoe UI",sans-serif}
+.b{font-weight:600}.sm{font-size:12px}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+.l{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+</style><rect width="100%" height="100%" class="bg"/>
+<line x1="64.0" y1="308.0" x2="600.0" y2="308.0" class="g" />
+<text x="56.0" y="312.0" class="m sm" text-anchor="end">79%</text>
+<line x1="64.0" y1="265.3" x2="600.0" y2="265.3" class="g" />
+<text x="56.0" y="269.3" class="m sm" text-anchor="end">80%</text>
+<line x1="64.0" y1="222.7" x2="600.0" y2="222.7" class="g" />
+<text x="56.0" y="226.7" class="m sm" text-anchor="end">81%</text>
+<line x1="64.0" y1="180.0" x2="600.0" y2="180.0" class="g" />
+<text x="56.0" y="184.0" class="m sm" text-anchor="end">82%</text>
+<line x1="64.0" y1="137.3" x2="600.0" y2="137.3" class="g" />
+<text x="56.0" y="141.3" class="m sm" text-anchor="end">83%</text>
+<line x1="64.0" y1="94.7" x2="600.0" y2="94.7" class="g" />
+<text x="56.0" y="98.7" class="m sm" text-anchor="end">84%</text>
+<line x1="64.0" y1="52.0" x2="600.0" y2="52.0" class="g" />
+<text x="56.0" y="56.0" class="m sm" text-anchor="end">85%</text>
+<text x="64.0" y="328.0" class="m sm" text-anchor="middle">1</text>
+<text x="166.9" y="328.0" class="m sm" text-anchor="middle">20</text>
+<text x="275.2" y="328.0" class="m sm" text-anchor="middle">40</text>
+<text x="383.4" y="328.0" class="m sm" text-anchor="middle">60</text>
+<text x="491.7" y="328.0" class="m sm" text-anchor="middle">80</text>
+<text x="600.0" y="328.0" class="m sm" text-anchor="middle">100</text>
+<line x1="64.0" y1="308.0" x2="600.0" y2="308.0" class="ax" />
+<text x="332.0" y="350.0" class="m" text-anchor="middle">Configurations tried</text>
+<text x="8.0" y="20.0" class="m" text-anchor="start">Score of the best one</text>
+<path d="M64.0 265.3L69.4 222.3L74.8 200.7L80.2 186.8L85.7 176.6L91.1 168.6L96.5 162.1L101.9 156.7L107.3 152.0L112.7 147.9L118.1 144.2L123.6 141.0L129.0 138.0L134.4 135.3L139.8 132.8L145.2 130.5L150.6 128.4L156.0 126.4L161.5 124.6L166.9 122.8L172.3 121.1L177.7 119.6L183.1 118.1L188.5 116.7L193.9 115.3L199.4 114.0L204.8 112.8L210.2 111.6L215.6 110.5L221.0 109.4L226.4 108.4L231.8 107.4L237.3 106.4L242.7 105.5L248.1 104.5L253.5 103.7L258.9 102.8L264.3 102.0L269.7 101.2L275.2 100.4L280.6 99.7L286.0 98.9L291.4 98.2L296.8 97.5L302.2 96.8L307.6 96.2L313.1 95.5L318.5 94.9L323.9 94.3L329.3 93.7L334.7 93.1L340.1 92.5L345.5 91.9L350.9 91.4L356.4 90.9L361.8 90.3L367.2 89.8L372.6 89.3L378.0 88.8L383.4 88.3L388.8 87.8L394.3 87.4L399.7 86.9L405.1 86.4L410.5 86.0L415.9 85.6L421.3 85.1L426.7 84.7L432.2 84.3L437.6 83.9L443.0 83.5L448.4 83.1L453.8 82.7L459.2 82.3L464.6 81.9L470.1 81.6L475.5 81.2L480.9 80.8L486.3 80.5L491.7 80.1L497.1 79.8L502.5 79.4L508.0 79.1L513.4 78.7L518.8 78.4L524.2 78.1L529.6 77.8L535.0 77.5L540.4 77.1L545.9 76.8L551.3 76.5L556.7 76.2L562.1 75.9L567.5 75.6L572.9 75.3L578.3 75.1L583.8 74.8L589.2 74.5L594.6 74.2L600.0 73.9" class="l s2" />
+<text x="608.0" y="77.9" class="t b" text-anchor="start">500 items</text>
+<path d="M64.0 265.3L69.4 251.7L74.8 244.9L80.2 240.5L85.7 237.3L91.1 234.7L96.5 232.7L101.9 231.0L107.3 229.5L112.7 228.2L118.1 227.0L123.6 226.0L129.0 225.1L134.4 224.2L139.8 223.4L145.2 222.7L150.6 222.0L156.0 221.4L161.5 220.8L166.9 220.3L172.3 219.7L177.7 219.2L183.1 218.8L188.5 218.3L193.9 217.9L199.4 217.5L204.8 217.1L210.2 216.7L215.6 216.4L221.0 216.0L226.4 215.7L231.8 215.4L237.3 215.1L242.7 214.8L248.1 214.5L253.5 214.2L258.9 213.9L264.3 213.7L269.7 213.4L275.2 213.2L280.6 212.9L286.0 212.7L291.4 212.5L296.8 212.3L302.2 212.0L307.6 211.8L313.1 211.6L318.5 211.4L323.9 211.2L329.3 211.0L334.7 210.9L340.1 210.7L345.5 210.5L350.9 210.3L356.4 210.2L361.8 210.0L367.2 209.8L372.6 209.7L378.0 209.5L383.4 209.4L388.8 209.2L394.3 209.1L399.7 208.9L405.1 208.8L410.5 208.6L415.9 208.5L421.3 208.3L426.7 208.2L432.2 208.1L437.6 208.0L443.0 207.8L448.4 207.7L453.8 207.6L459.2 207.5L464.6 207.3L470.1 207.2L475.5 207.1L480.9 207.0L486.3 206.9L491.7 206.8L497.1 206.7L502.5 206.5L508.0 206.4L513.4 206.3L518.8 206.2L524.2 206.1L529.6 206.0L535.0 205.9L540.4 205.8L545.9 205.7L551.3 205.6L556.7 205.5L562.1 205.4L567.5 205.3L572.9 205.3L578.3 205.2L583.8 205.1L589.2 205.0L594.6 204.9L600.0 204.8" class="l s1" />
+<text x="608.0" y="208.8" class="t b" text-anchor="start">5,000 items</text>
+<line x1="64.0" y1="265.3" x2="600.0" y2="265.3" class="ref" />
+<text x="608.0" y="269.3" class="m" text-anchor="start">true score</text>
+</svg>

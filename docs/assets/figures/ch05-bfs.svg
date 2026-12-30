@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 262" width="720" height="262" role="img"><title>Breadth-first search distances on a grid</title><style>
+svg{color-scheme:light dark}
+.bg{fill:#fff}.t{fill:#191919}.m{fill:#666}.g{stroke:#e7e7e7}.ax{stroke:#c2c2c2}
+.ref{stroke:#666;stroke-width:1.5;stroke-dasharray:6 4;fill:none}
+.s1{stroke:#257de0}.s2{stroke:#f47230}.s3{stroke:#00b894}.s0{stroke:#c2c2c2}
+.f1{fill:#257de0}.f2{fill:#f47230}.f3{fill:#00b894}.f0{fill:#e7e7e7}.f9{fill:#b4b4b4}
+.ring{stroke:#fff;stroke-width:2}.card{fill:#fff;stroke:#c2c2c2}
+@media (prefers-color-scheme:dark){
+.bg{fill:#191919}.t{fill:#efefef}.m{fill:#9c9c9c}.g{stroke:#303030}.ax{stroke:#474747}
+.ref{stroke:#9c9c9c}
+.s1{stroke:#338ced}.s2{stroke:#e76624}.s3{stroke:#00a888}.s0{stroke:#474747}
+.f1{fill:#338ced}.f2{fill:#e76624}.f3{fill:#00a888}.f0{fill:#383838}.f9{fill:#5c5c5c}
+.ring{stroke:#191919}.card{fill:#191919;stroke:#474747}}
+text{font:13px system-ui,-apple-system,"Segoe UI",sans-serif}
+.b{font-weight:600}.sm{font-size:12px}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+.l{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+</style><rect width="100%" height="100%" class="bg"/>
+<rect x="111.0" y="19.0" width="54.0" height="54.0" rx="4" class="card" />
+<rect x="111.0" y="19.0" width="54.0" height="54.0" rx="4" class="f1" opacity=".22"/>
+<text x="138.0" y="51.0" class="t b" text-anchor="middle">0</text>
+<rect x="167.0" y="19.0" width="54.0" height="54.0" rx="4" class="card" />
+<rect x="167.0" y="19.0" width="54.0" height="54.0" rx="4" class="f1" opacity=".22"/>
+<text x="194.0" y="51.0" class="t b" text-anchor="middle">1</text>
+<rect x="223.0" y="19.0" width="54.0" height="54.0" rx="4" class="f0" />
+<text x="250.0" y="50.0" class="m sm" text-anchor="middle">wall</text>
+<rect x="279.0" y="19.0" width="54.0" height="54.0" rx="4" class="card" />
+<text x="306.0" y="51.0" class="t b" text-anchor="middle">5</text>
+<rect x="111.0" y="75.0" width="54.0" height="54.0" rx="4" class="f0" />
+<text x="138.0" y="106.0" class="m sm" text-anchor="middle">wall</text>
+<rect x="167.0" y="75.0" width="54.0" height="54.0" rx="4" class="card" />
+<rect x="167.0" y="75.0" width="54.0" height="54.0" rx="4" class="f1" opacity=".22"/>
+<text x="194.0" y="107.0" class="t b" text-anchor="middle">2</text>
+<rect x="223.0" y="75.0" width="54.0" height="54.0" rx="4" class="card" />
+<text x="250.0" y="107.0" class="t b" text-anchor="middle">3</text>
+<rect x="279.0" y="75.0" width="54.0" height="54.0" rx="4" class="card" />
+<text x="306.0" y="107.0" class="t b" text-anchor="middle">4</text>
+<rect x="111.0" y="131.0" width="54.0" height="54.0" rx="4" class="card" />
+<text x="138.0" y="163.0" class="t b" text-anchor="middle">4</text>
+<rect x="167.0" y="131.0" width="54.0" height="54.0" rx="4" class="card" />
+<rect x="167.0" y="131.0" width="54.0" height="54.0" rx="4" class="f1" opacity=".22"/>
+<text x="194.0" y="163.0" class="t b" text-anchor="middle">3</text>
+<rect x="223.0" y="131.0" width="54.0" height="54.0" rx="4" class="card" />
+<rect x="223.0" y="131.0" width="54.0" height="54.0" rx="4" class="f1" opacity=".22"/>
+<text x="250.0" y="163.0" class="t b" text-anchor="middle">4</text>
+<rect x="279.0" y="131.0" width="54.0" height="54.0" rx="4" class="f0" />
+<text x="306.0" y="162.0" class="m sm" text-anchor="middle">wall</text>
+<rect x="111.0" y="187.0" width="54.0" height="54.0" rx="4" class="card" />
+<text x="138.0" y="219.0" class="t b" text-anchor="middle">5</text>
+<rect x="167.0" y="187.0" width="54.0" height="54.0" rx="4" class="f0" />
+<text x="194.0" y="218.0" class="m sm" text-anchor="middle">wall</text>
+<rect x="223.0" y="187.0" width="54.0" height="54.0" rx="4" class="card" />
+<rect x="223.0" y="187.0" width="54.0" height="54.0" rx="4" class="f1" opacity=".22"/>
+<text x="250.0" y="219.0" class="t b" text-anchor="middle">5</text>
+<rect x="279.0" y="187.0" width="54.0" height="54.0" rx="4" class="card" />
+<rect x="279.0" y="187.0" width="54.0" height="54.0" rx="4" class="f1" opacity=".22"/>
+<text x="306.0" y="219.0" class="t b" text-anchor="middle">6</text>
+<text x="390.0" y="52.0" class="t" text-anchor="start">Each number is the step at which</text>
+<text x="390.0" y="74.0" class="t" text-anchor="start">BFS first reaches that cell.</text>
+<text x="390.0" y="96.0" class="m" text-anchor="start"></text>
+<text x="390.0" y="118.0" class="m" text-anchor="start">The search spreads in rings: every</text>
+<text x="390.0" y="140.0" class="m" text-anchor="start">distance-3 cell before any distance-4.</text>
+<text x="390.0" y="162.0" class="m" text-anchor="start"></text>
+<text x="390.0" y="184.0" class="m" text-anchor="start">First arrival is therefore the shortest</text>
+<text x="390.0" y="206.0" class="m" text-anchor="start">route. Here the exit costs 6 steps.</text>
+</svg>

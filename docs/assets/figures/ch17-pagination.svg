@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img"><title>Rows read by a full export</title><style>
+svg{color-scheme:light dark}
+.bg{fill:#fff}.t{fill:#191919}.m{fill:#666}.g{stroke:#e7e7e7}.ax{stroke:#c2c2c2}
+.ref{stroke:#666;stroke-width:1.5;stroke-dasharray:6 4;fill:none}
+.s1{stroke:#257de0}.s2{stroke:#f47230}.s3{stroke:#00b894}.s0{stroke:#c2c2c2}
+.f1{fill:#257de0}.f2{fill:#f47230}.f3{fill:#00b894}.f0{fill:#e7e7e7}.f9{fill:#b4b4b4}
+.ring{stroke:#fff;stroke-width:2}.card{fill:#fff;stroke:#c2c2c2}
+@media (prefers-color-scheme:dark){
+.bg{fill:#191919}.t{fill:#efefef}.m{fill:#9c9c9c}.g{stroke:#303030}.ax{stroke:#474747}
+.ref{stroke:#9c9c9c}
+.s1{stroke:#338ced}.s2{stroke:#e76624}.s3{stroke:#00a888}.s0{stroke:#474747}
+.f1{fill:#338ced}.f2{fill:#e76624}.f3{fill:#00a888}.f0{fill:#383838}.f9{fill:#5c5c5c}
+.ring{stroke:#191919}.card{fill:#191919;stroke:#474747}}
+text{font:13px system-ui,-apple-system,"Segoe UI",sans-serif}
+.b{font-weight:600}.sm{font-size:12px}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+.l{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+</style><rect width="100%" height="100%" class="bg"/>
+<line x1="64.0" y1="308.0" x2="630.0" y2="308.0" class="g" />
+<text x="56.0" y="312.0" class="m sm" text-anchor="end">0</text>
+<line x1="64.0" y1="256.8" x2="630.0" y2="256.8" class="g" />
+<text x="56.0" y="260.8" class="m sm" text-anchor="end">1bn</text>
+<line x1="64.0" y1="205.6" x2="630.0" y2="205.6" class="g" />
+<text x="56.0" y="209.6" class="m sm" text-anchor="end">2bn</text>
+<line x1="64.0" y1="154.4" x2="630.0" y2="154.4" class="g" />
+<text x="56.0" y="158.4" class="m sm" text-anchor="end">3bn</text>
+<line x1="64.0" y1="103.2" x2="630.0" y2="103.2" class="g" />
+<text x="56.0" y="107.2" class="m sm" text-anchor="end">4bn</text>
+<line x1="64.0" y1="52.0" x2="630.0" y2="52.0" class="g" />
+<text x="56.0" y="56.0" class="m sm" text-anchor="end">5bn</text>
+<text x="64.0" y="328.0" class="m sm" text-anchor="middle">0</text>
+<text x="177.2" y="328.0" class="m sm" text-anchor="middle">200k</text>
+<text x="290.4" y="328.0" class="m sm" text-anchor="middle">400k</text>
+<text x="403.6" y="328.0" class="m sm" text-anchor="middle">600k</text>
+<text x="516.8" y="328.0" class="m sm" text-anchor="middle">800k</text>
+<text x="630.0" y="328.0" class="m sm" text-anchor="middle">1M</text>
+<line x1="64.0" y1="308.0" x2="630.0" y2="308.0" class="ax" />
+<text x="347.0" y="350.0" class="m" text-anchor="middle">Orders to export</text>
+<text x="8.0" y="20.0" class="m" text-anchor="start">Rows read</text>
+<path d="M64.0 308.0L69.7 308.0L75.4 307.9L81.2 307.8L86.9 307.6L92.6 307.3L98.3 307.1L104.0 306.7L109.7 306.3L115.5 305.9L121.2 305.4L126.9 304.8L132.6 304.2L138.3 303.6L144.0 302.9L149.8 302.1L155.5 301.3L161.2 300.5L166.9 299.5L172.6 298.6L178.3 297.6L184.1 296.5L189.8 295.4L195.5 294.2L201.2 293.0L206.9 291.7L212.6 290.3L218.4 289.0L224.1 287.5L229.8 286.0L235.5 284.5L241.2 282.9L246.9 281.3L252.7 279.6L258.4 277.8L264.1 276.0L269.8 274.1L275.5 272.2L281.3 270.3L287.0 268.3L292.7 266.2L298.4 264.1L304.1 261.9L309.8 259.7L315.6 257.4L321.3 255.1L327.0 252.7L332.7 250.3L338.4 247.8L344.1 245.3L349.9 242.7L355.6 240.1L361.3 237.4L367.0 234.6L372.7 231.8L378.4 229.0L384.2 226.1L389.9 223.1L395.6 220.1L401.3 217.1L407.0 214.0L412.7 210.8L418.5 207.6L424.2 204.3L429.9 201.0L435.6 197.6L441.3 194.2L447.1 190.7L452.8 187.2L458.5 183.6L464.2 180.0L469.9 176.3L475.6 172.6L481.4 168.8L487.1 165.0L492.8 161.1L498.5 157.1L504.2 153.1L509.9 149.1L515.7 145.0L521.4 140.8L527.1 136.6L532.8 132.4L538.5 128.1L544.2 123.7L550.0 119.3L555.7 114.8L561.4 110.3L567.1 105.7L572.8 101.1L578.5 96.4L584.3 91.7L590.0 86.9L595.7 82.1L601.4 77.2L607.1 72.3L612.8 67.3L618.6 62.2L624.3 57.1L630.0 52.0" class="l s2" />
+<path d="M64.0 307.9L69.7 307.9L75.4 307.9L81.2 307.9L86.9 307.9L92.6 307.9L98.3 307.9L104.0 307.9L109.7 307.9L115.5 307.9L121.2 307.9L126.9 307.9L132.6 307.9L138.3 307.9L144.0 307.9L149.8 307.9L155.5 307.9L161.2 307.9L166.9 307.9L172.6 307.9L178.3 307.9L184.1 307.9L189.8 307.9L195.5 307.9L201.2 307.9L206.9 307.9L212.6 307.9L218.4 307.9L224.1 307.9L229.8 307.9L235.5 307.9L241.2 307.9L246.9 307.9L252.7 307.9L258.4 307.9L264.1 307.9L269.8 307.9L275.5 307.9L281.3 307.9L287.0 307.9L292.7 307.9L298.4 307.9L304.1 307.9L309.8 307.9L315.6 307.9L321.3 307.9L327.0 307.9L332.7 307.9L338.4 307.9L344.1 307.9L349.9 307.9L355.6 307.9L361.3 307.9L367.0 307.9L372.7 307.9L378.4 307.9L384.2 307.9L389.9 307.9L395.6 307.9L401.3 307.9L407.0 307.9L412.7 307.9L418.5 307.9L424.2 307.9L429.9 307.9L435.6 307.9L441.3 307.9L447.1 307.9L452.8 307.9L458.5 307.9L464.2 307.9L469.9 307.9L475.6 307.9L481.4 307.9L487.1 307.9L492.8 307.9L498.5 307.9L504.2 307.9L509.9 307.9L515.7 307.9L521.4 307.9L527.1 307.9L532.8 307.9L538.5 307.9L544.2 307.9L550.0 307.9L555.7 307.9L561.4 307.9L567.1 307.9L572.8 307.9L578.5 307.9L584.3 307.9L590.0 307.9L595.7 307.9L601.4 307.9L607.1 307.9L612.8 307.9L618.6 307.9L624.3 307.9L630.0 307.9" class="l s1" />
+<text x="638.0" y="56.0" class="t b" text-anchor="start">Offset</text>
+<text x="638.0" y="308.0" class="t b" text-anchor="start">Keyset</text>
+</svg>
